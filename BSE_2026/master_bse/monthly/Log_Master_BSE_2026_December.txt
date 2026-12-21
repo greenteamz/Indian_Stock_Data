@@ -145601,3 +145601,9 @@ Length: 1, dtype: str
 [2026-12-19 00:31:58] Start to load data to BigQuery from BSE_2026/master_bse/temp_processed.csv.
 [2026-12-19 00:32:03] Error loading data to BigQuery: 403 Quota exceeded: Your project exceeded quota for free storage for projects. For more information, see https://cloud.google.com/bigquery/docs/troubleshoot-quotas; reason: quotaExceeded, location: free.storage, message: Quota exceeded: Your project exceeded quota for free storage for projects. For more information, see https://cloud.google.com/bigquery/docs/troubleshoot-quotas
 [2026-12-19 00:32:03] BSE Daily Script execution completed.
+[2026-12-22 03:06:59] Checking market holiday for Data for RELIANCE.NS on 2026-12-22 to 2026-12-23 03:06:51.210907+05:30
+[2026-12-22 03:06:59] Data: Price            Close         High          Low         Open      Volume
+Ticker     RELIANCE.NS  RELIANCE.NS  RELIANCE.NS  RELIANCE.NS RELIANCE.NS
+Date                                                                     
+2026-12-21      1235.5  1247.599976  1229.199951  1244.599976    12268583
+[2026-12-22 03:06:59] Today is holiday or weekend. No trading data available for RELIANCE.NS from 2026-12-22 to 2026-12-23 03:06:51.210907+05:30.
