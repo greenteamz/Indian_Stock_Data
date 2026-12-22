@@ -1,0 +1,6 @@
+[2026-12-23 01:29:03] Checking market holiday for Data for RELIANCE.NS on 2026-12-23 to 2026-12-24 01:28:58.154766+05:30
+[2026-12-23 01:29:03] Data: Price            Close        High          Low         Open      Volume
+Ticker     RELIANCE.NS RELIANCE.NS  RELIANCE.NS  RELIANCE.NS RELIANCE.NS
+Date                                                                    
+2026-12-22      1235.0      1237.5  1219.199951  1234.599976     9039144
+[2026-12-23 01:29:03] Today is holiday or weekend. No trading data available for RELIANCE.NS from 2026-12-23 to 2026-12-24 01:28:58.154766+05:30.
