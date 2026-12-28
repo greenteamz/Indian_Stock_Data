@@ -145630,3 +145630,9 @@ Date
 Columns: [(Adj Close, RELIANCE.NS), (Close, RELIANCE.NS), (High, RELIANCE.NS), (Low, RELIANCE.NS), (Open, RELIANCE.NS), (Volume, RELIANCE.NS)]
 Index: []
 [2026-12-26 00:48:55] Today is holiday or weekend. No trading data available for RELIANCE.NS from 2026-12-26 to 2026-12-27 00:48:47.608050+05:30.
+[2026-12-29 04:46:11] Checking market holiday for Data for RELIANCE.NS on 2026-12-29 to 2026-12-30 04:46:05.627091+05:30
+[2026-12-29 04:46:11] Data: Price             Close         High          Low        Open      Volume
+Ticker      RELIANCE.NS  RELIANCE.NS  RELIANCE.NS RELIANCE.NS RELIANCE.NS
+Date                                                                     
+2026-12-28  1230.400024  1237.699951  1220.099976      1228.0     7661978
+[2026-12-29 04:46:11] Today is holiday or weekend. No trading data available for RELIANCE.NS from 2026-12-29 to 2026-12-30 04:46:05.627091+05:30.
